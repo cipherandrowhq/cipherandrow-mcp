@@ -1,11 +1,11 @@
 # Changelog
 
-This changelog tracks the **public MCP tool surface** as reflected in this repository. The
-live server at `https://mcp.cipherandrow.com/mcp` is the source of truth; entries here
-record surface-level changes that affect integrators.
+## 2027-01-01 - retired
 
-The format follows [Keep a Changelog](https://keepachangelog.com/); the server reports its
-build under `serverInfo.version` (call `cr_session_status` to read it live).
+- The freight verification MCP server is retired. Its schemas, client configs and guides were removed from `main` and
+  remain in the git history. See the [README](./README.md).
+
+Older entries below describe the service as it was.
 
 ## 2026-07-12 - schema refresh + UI widgets
 
@@ -14,11 +14,11 @@ build under `serverInfo.version` (call `cr_session_status` to read it live).
   materially richer than the prior docs (bond sub-fields, fraud-signal breakdowns,
   `data_confidence`, `available_tools`/`granted_scopes` on `cr_session_status`).
 - **Removed `agent_key` from every tool's advertised schema.** OAuth/Bearer is the only
-  connection path reflected in the current tool surface; see [TOOLS.md](docs/TOOLS.md).
+  connection path reflected in the current tool surface; see [TOOLS.md](https://github.com/cipherandrowhq/cipherandrow-mcp/blob/845bccd4/docs/TOOLS.md).
 - **New:** `cr_verify_carrier`, `cr_verify_broker`, `cr_search_registry`, and
   `cr_list_partners` now return an MCP UI widget resource (`_meta.ui.resourceUri`) for
   clients that support the Apps SDK convention - see
-  [MCP UI widgets](docs/TOOLS.md#mcp-ui-widgets).
+  [MCP UI widgets](https://github.com/cipherandrowhq/cipherandrow-mcp/blob/845bccd4/docs/TOOLS.md#mcp-ui-widgets).
 
 ## Server 2.1.0 - dashboard parity
 
